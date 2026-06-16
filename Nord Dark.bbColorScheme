@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BackgroundColor</key>
+	<string>hsla(0.611, 0.161, 0.151, 1.000)</string> <key>GutterBackgroundColor</key>
+	<string>hsla(0.611, 0.163, 0.184, 1.000)</string> <key>PrimaryHighlightColor</key>
+	<string>hsla(0.611, 0.160, 0.251, 1.000)</string> <key>InsertionPointLineHighlightColor</key>
+	<string>hsla(0.611, 0.163, 0.184, 1.000)</string>
+	<key>LineNumberColor</key>
+	<string>hsla(0.611, 0.117, 0.392, 1.000)</string> <key>InvisibleOthersColor</key>
+	<string>hsla(0.611, 0.117, 0.392, 1.000)</string>
+
+	<key>com.barebones.bblm.code</key>
+	<string>hsla(0.583, 0.273, 0.902, 1.000)</string> <key>com.barebones.bblm.comment</key>
+	<string>hsla(0.611, 0.117, 0.392, 1.000)</string> <key>com.barebones.bblm.keyword</key>
+	<string>hsla(0.536, 0.371, 0.584, 1.000)</string> <key>com.barebones.bblm.string</key>
+	<string>hsla(0.256, 0.272, 0.614, 1.000)</string> <key>com.barebones.bblm.number</key>
+	<string>hsla(0.791, 0.347, 0.690, 1.000)</string> <key>com.barebones.bblm.preprocessor</key>
+	<string>hsla(0.498, 0.373, 0.531, 1.000)</string> <key>com.barebones.bblm.variable</key>
+	<string>hsla(0.565, 0.254, 0.825, 1.000)</string> <key>com.barebones.bblm.indexed-symbol</key>
+	<string>hsla(0.509, 0.457, 0.655, 1.000)</string> <key>com.barebones.bblm.predefined-symbol</key>
+	<string>hsla(0.537, 0.395, 0.725, 1.000)</string> <key>com.barebones.bblm.sgml-tag</key>
+	<string>hsla(0.536, 0.371, 0.584, 1.000)</string> <key>com.barebones.bblm.html.attribute-name</key>
+	<string>hsla(0.509, 0.457, 0.655, 1.000)</string> <key>com.barebones.bblm.html.attribute-value</key>
+	<string>hsla(0.256, 0.272, 0.614, 1.000)</string> <key>com.barebones.bblm.sgml-cdata</key>
+	<string>hsla(0.537, 0.395, 0.725, 1.000)</string> <key>com.barebones.bblm.heredoc-string</key>
+	<string>hsla(0.256, 0.272, 0.614, 1.000)</string> <key>DifferenceHighlightColor</key>
+	<string>hsla(0.988, 0.400, 0.522, 1.000)</string> <key>SublineDifferenceHighlightColor</key>
+	<string>hsla(0.043, 0.534, 0.569, 1.000)</string> </dict>
+</plist>

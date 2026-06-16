@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BackgroundColor</key>
+	<string>hsla(0.572, 0.134, 0.204, 1.000)</string>
+	<key>DifferenceHighlightColor</key>
+	<string>hsla(0.333, 0.088, 0.288, 1.000)</string>
+	<key>GutterBackgroundColor</key>
+	<string>hsla(0.556, 0.132, 0.231, 1.000)</string>
+	<key>InsertionPointLineHighlightColor</key>
+	<string>hsla(0.556, 0.132, 0.231, 1.000)</string>
+	<key>InvisibleOthersColor</key>
+	<string>hsla(0.565, 0.106, 0.312, 1.000)</string>
+	<key>LineNumberColor</key>
+	<string>hsla(0.278, 0.053, 0.494, 1.000)</string>
+	<key>PrimaryHighlightColor</key>
+	<string>hsla(0.919, 0.188, 0.282, 1.000)</string>
+	<key>SublineDifferenceHighlightColor</key>
+	<string>hsla(0.021, 0.119, 0.286, 1.000)</string>
+	<key>UseCustomHighlightColor</key>
+	<true/>
+	<key>com.barebones.bblm.code</key>
+	<string>hsla(0.111, 0.297, 0.747, 1.000)</string>
+	<key>com.barebones.bblm.comment</key>
+	<string>hsla(0.343, 0.053, 0.551, 1.000)</string>
+	<key>com.barebones.bblm.heredoc-string</key>
+	<string>hsla(0.419, 0.339, 0.635, 1.000)</string>
+	<key>com.barebones.bblm.html.attribute-name</key>
+	<string>hsla(0.111, 0.541, 0.678, 1.000)</string>
+	<key>com.barebones.bblm.html.attribute-value</key>
+	<string>hsla(0.324, 0.325, 0.627, 1.000)</string>
+	<key>com.barebones.bblm.indexed-symbol</key>
+	<string>hsla(0.324, 0.325, 0.627, 1.000)</string>
+	<key>com.barebones.bblm.keyword</key>
+	<string>hsla(0.472, 0.354, 0.618, 1.000)</string>
+	<key>com.barebones.bblm.markdown.InlineCode</key>
+	<string>hsla(0.430, 0.591, 0.720, 1.000)</string>
+	<key>com.barebones.bblm.markdown.InlineLinkText</key>
+	<string>hsla(0.404, 0.098, 0.712, 1.000)</string>
+	<key>com.barebones.bblm.number</key>
+	<string>hsla(0.051, 0.718, 0.680, 1.000)</string>
+	<key>com.barebones.bblm.predefined-symbol</key>
+	<string>hsla(0.419, 0.339, 0.635, 1.000)</string>
+	<key>com.barebones.bblm.preprocessor</key>
+	<string>hsla(0.919, 0.324, 0.718, 1.000)</string>
+	<key>com.barebones.bblm.sgml-cdata</key>
+	<string>hsla(0.419, 0.339, 0.635, 1.000)</string>
+	<key>com.barebones.bblm.sgml-tag</key>
+	<string>hsla(0.997, 0.635, 0.696, 1.000)</string>
+	<key>com.barebones.bblm.string</key>
+	<string>hsla(0.111, 0.541, 0.678, 1.000)</string>
+	<key>com.barebones.bblm.variable</key>
+	<string>hsla(0.111, 0.297, 0.747, 1.000)</string>
+</dict>
+</plist>
